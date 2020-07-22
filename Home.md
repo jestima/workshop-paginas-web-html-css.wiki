@@ -25,9 +25,9 @@ Serve para definir a estrutura de páginas Web através da utilização de etiqu
 </html>
 ```
 
-### Etiquetas (tags) HTML
+### 1.3. Etiquetas (tags) e elementos em HTML
 
-As etiquetas (_Tags_) utilizadas para "marcar" conteúdo e têm a forma **<nome da etiqueta>**. Na sua maioria, as etiquetas marcam o texto na início, na forma **<etiqueta>** e no fim, na forma **</etiqueta>**. 
+As etiquetas (_Tags_) utilizadas para "marcar" conteúdo e têm a forma **\<nome da etiqueta>**. Na sua maioria, as etiquetas marcam o conteúdo no início na forma **\<etiqueta>**, e no fim na forma **\</etiqueta>**.
 
 Para aprender-mos HTML teremos que estudar as etiquetas que existem de forma a conseguirmos estruturar documentos HTML. Aqui esão algumas etiquetas básicas de HTML e veremos outras um pouco mais à frente.
 
@@ -41,9 +41,11 @@ Para aprender-mos HTML teremos que estudar as etiquetas que existem de forma a c
 | **\<h1>**          | Representa um cabeçalho de nível 1                                          |
 | **\<p>**           | Representa um parágrafo                                                     |
 
-### Declaração <!DOCTYPE>
+Ao conjunto das etiquetas com o respetivo conteúdo chamamos elementos HTML. Por exemplo, **\<h1>Isto é um texto que é mostrado como cabeçalho\</h1>** é um **elemento h1**.
 
-A declaração <!DOCTYPE> que normalmente surge no início de uma página HTML serve para o navegador (_browser_) saber qual a versão HTML utilizada no documento. Para a versão atual HTML5 a declaração deve ser **<!DOCTYPE html>**.
+### 1.4. Declaração <!DOCTYPE>
+
+A declaração \<!DOCTYPE> que normalmente surge no início de uma página HTML serve para o navegador (_browser_) saber qual a versão HTML utilizada no documento. Para a versão atual HTML5 a declaração deve ser **\<!DOCTYPE html>**.
 
 ## 2. Etiquetas HTML básicas
 
@@ -77,7 +79,7 @@ Vamos testar no browser:
 
 ### 2.2. Etiqueta de Parágrafo
 
-Esta etiqueta é usada para estruturar o texto em diferentes parágrafos. O texto de cada parágrafo deverá ser colocado entre a etiqueta de abertura de parágrafo **<p>** e a etiqueta de fecho de parágrafo **</p>**.
+Esta etiqueta é usada para estruturar o texto em diferentes parágrafos. O texto de cada parágrafo deverá ser colocado entre a etiqueta de abertura de parágrafo **\<p>** e a etiqueta de fecho de parágrafo **\</p>**.
 
 ```
 <!DOCTYPE html>
@@ -98,7 +100,7 @@ Esta etiqueta é usada para estruturar o texto em diferentes parágrafos. O text
 
 ### 2.3. Etiqueta de quebra de linha
 
-Se pretendermos forçar uma parte do texto de um parágrafo a começar na linha seguinte, sem criar um novo parágrafo, então temos que usar uma etiqueta que define uma quebra de linha **<br />**. Este é um elemento vazio, ou seja, não há etiqueta de início e de fim, mas apenas uma única etiqueta.
+Se pretendermos forçar uma parte do texto de um parágrafo a começar na linha seguinte, sem criar um novo parágrafo, então temos que usar uma etiqueta que define uma quebra de linha **\<br />**. Este é um elemento vazio, ou seja, não há etiqueta de início e de fim, mas apenas uma única etiqueta.
 
 Vamos testar:
 
@@ -168,16 +170,15 @@ Vamos testar:
 </html>
 ```
 
-## 3. Elementos HTML
-## 4. Atributos HTML
-## 5. Formatação HTML
-## 6. Etiquetas Meta (Meta tags) em HTML
-## 7. Comentários em HTML
-## 8. Imagens em HTML
-## 9. Tabelas em HTML
-## 10. Listas em HTML
-## 11. Links em HTML
-## 12. Layout com tabelas em HTML
+## 3. Atributos HTML
+## 4. Formatação HTML
+## 5. Etiquetas Meta (Meta tags) em HTML
+## 6. Comentários em HTML
+## 7. Imagens em HTML
+## 8. Tabelas em HTML
+## 9. Listas em HTML
+## 10. Links em HTML
+## 11. Layout com tabelas em HTML
 
 
 
