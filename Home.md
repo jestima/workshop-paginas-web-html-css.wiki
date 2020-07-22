@@ -269,7 +269,7 @@ Muitas vezes é necessário adicionar comentários ao código HTML que não pret
 
 Vamos testar com um dos exemplos anteriores.
 
-## 8. Cores em HTML
+## 7. Cores em HTML
 
 As cores em HTML podem ser especificadas de várias formas. Uma delas é através do seu nome. A linguagem HTML suporta [140 nomes de cores standard](https://www.w3schools.com/colors/colors_names.asp).
 
@@ -294,7 +294,17 @@ Exemplos de cor dos limites (_border color_):
 <h1 style="border:4px solid Violet;">Bem-vindos</h1>
 ```
 
-## 7. Imagens em HTML
+## 8. HTML Links - Hyperlinks
+
+HTML links permitem-nos criar ligações que nos redirecionam para outras páginas. Normalmente, quando passamos o rato sobre um link, o seu icon altera-se para uma mão. O elemento que nos permite definir links é a etiqueta ```<a>```, com a sintax ```<a href="url">texto a mostrar</a>```
+
+Por exemplo:
+
+```
+<a href="https://www.iade.europeia.pt/cursos/licenciaturas/licenciaturas/engenharia-de-informatica">Visita a página da Licenciatura em Engenharia Informática do IADE</a>
+```
+
+## 9. Imagens em HTML
 
 As imagens usam um elemento HTML específico, designado ```<img>```, que, juntamente com determinados atributos, permite mostrar imagens numa página Web. Há dois atributos que são obrigatórios:
 * ```src``` - representa o caminho para a imagem;
@@ -304,16 +314,126 @@ Opcionalmente, é possível alterar o tamanho da imagem que vai ser mostrada na 
 
 Vamos testar:
 ```
-<img src="html5.gif" alt="HTML5 Icon" width="128" height="128">
+<img src="ue-iade-h75[1].png" alt="IADE logo" width="128" height="128">
 
-<img src="html5.gif" alt="HTML5 Icon" style="width:128px;height:128px;">
+<img src="ue-iade-h75[1].png" alt="IADE logo" style="width:128px;height:128px;">
 ```
 
-## 8. Tabelas em HTML
-## 9. Listas em HTML
-## 10. Links em HTML
-## 11. Layout com tabelas em HTML
+#### imagens como links
 
+As imagens podem ser usadas como links para ligarem a outras páginas. Para isso é necessário defenir a imagem dentro do elemento ```<a> ... </a>```.
 
+Por exemplo:
+
+```
+<a href="https://www.iade.europeia.pt/">
+   <img src="ue-iade-h75[1].png" alt="IADE logo">
+</a>
+```
+
+## 10. Tabelas em HTML
+
+Tabelas são uma forma de organizar conteúdo em linhas e colunas. São também uma forma de definirmos o layout de uma página Web, como iremos ver mais à frente.
+
+#### Definir uma tabela
+
+A forma de definir uma tabela é através do elemento ```<table>```. Cada linha da tabela é definida através do elemento ```<tr>```, e cada célula através do elemento ```<td>```. Existe ainda o elemento ```<th>``` que permite definir os cabeçalhos da tabela (tipicamente a primeira linha).
+
+Vamos ver um exemplo:
+
+```
+<table style="width:100%">
+   <tr>
+      <th>Nome</th>
+      <th>Sobrenome</th>
+      <th>Idade</th>
+   </tr>
+   <tr>
+      <td>António</td>
+      <td>altivo</td>
+      <td>20</td>
+   </tr>
+   <tr>
+      <td>Maria</td>
+      <td>Pereira</td>
+      <td>19</td>
+   </tr>
+</table>
+```
+
+## 11. Listas em HTML
+
+Permitem agrupar um conjunto de items relacionados em listas, que podem ser ordenadas (```<ol>```) ou não ordenadas (```<ul>```). Cada item da lista é definido através do elemento ```<li>```.
+
+Vejamos agora um exemplo de uma lista não ordenada:
+
+```
+<ul>
+   <li>Engenharia Informática</li>
+   <li>Informática de Gestão</li>
+   <li>Desenvolvimento de Jogos</li>
+   <li>Tecnologias Criativas</li>
+</ul>
+```
+
+Vejamos agora um exemplo de uma lista ordenada:
+
+```
+<ol>
+   <li>Engenharia Informática</li>
+   <li>Informática de Gestão</li>
+   <li>Desenvolvimento de Jogos</li>
+   <li>Tecnologias Criativas</li>
+</ol>
+```
+
+## 12. Layout com tabelas em HTML
+
+A forma mais popular de definir o layout de uma página é através da utilização de tabelas.
+
+Vejamos o exemplo seguinte:
+
+```
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <title>Layout HTML utilizando tabelas</title>
+   </head>
+
+   <body>
+      <table width = "100%" border = "0">
+         
+         <tr>
+            <td colspan = "2" style="background-color:Tomato;">
+               <h1>Página Web sobre o IADE-Universidade Europeia</h1>
+            </td>
+         </tr>
+         <tr valign = "top">
+            <td style="background-color:Gray; width:50;">
+               <b>Lista de cursos</b><br />
+               Engenharia Informática<br />
+               Informática de Gestão<br />
+               Desenvolvimento de Jogos<br />
+               Tecnologias Criativas...
+            </td>
+            
+            <td style="background-color:LightGray; width:100; height:200;">
+               Texto sobre o IADE e a Universidade Europeia
+            </td>
+         </tr>
+         <tr>
+            <td colspan = "2" style="background-color:Orange;">
+               <center>
+                  Copyright IADE-UE 2020
+               </center>
+            </td>
+         </tr>
+         
+      </table>
+   </body>
+
+</html>
+```
 
 
