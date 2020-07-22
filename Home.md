@@ -27,7 +27,7 @@ Serve para definir a estrutura de páginas Web através da utilização de etiqu
 
 ### 1.3. Etiquetas (tags) e elementos em HTML
 
-As etiquetas (_Tags_) utilizadas para "marcar" conteúdo e têm a forma **\<nome da etiqueta>**. Na sua maioria, as etiquetas marcam o conteúdo no início na forma **\<etiqueta>**, e no fim na forma **\</etiqueta>**.
+As **etiquetas** (_Tags_) são utilizadas para "marcar" conteúdo e têm a forma de **\<nome da etiqueta>**. Na sua maioria, as etiquetas marcam o conteúdo no início no formato **\<etiqueta>**, e no fim no formato **\</etiqueta>**.
 
 Para aprender-mos HTML teremos que estudar as etiquetas que existem de forma a conseguirmos estruturar documentos HTML. Aqui esão algumas etiquetas básicas de HTML e veremos outras um pouco mais à frente.
 
@@ -41,7 +41,11 @@ Para aprender-mos HTML teremos que estudar as etiquetas que existem de forma a c
 | **\<h1>**          | Representa um cabeçalho de nível 1                                          |
 | **\<p>**           | Representa um parágrafo                                                     |
 
-Ao conjunto das etiquetas com o respetivo conteúdo chamamos elementos HTML. Por exemplo, **\<h1>Isto é um texto que é mostrado como cabeçalho\</h1>** é um **elemento h1**.
+#### Elementos HTML
+
+Ao conjunto das etiquetas com o respetivo conteúdo chamamos **elementos HTML**. Por exemplo, **\<h1>Isto é um texto que é mostrado como cabeçalho\</h1>** é um **elemento h1**.
+
+Os elementos HTML podem estar contidos uns dentro dos outros. Podemos observar esse comportamento no exemplo anterior.
 
 ### 1.4. Declaração <!DOCTYPE>
 
@@ -171,7 +175,65 @@ Vamos testar:
 ```
 
 ## 3. Atributos HTML
-## 4. Formatação HTML
+
+Até agora temos usados etiquetas HTML no seu formato mais simples. Por exemplo, o elemento parágrafo no formato \<p>. No entanto, a maioria das etiquetas pode conter também atributos, que são constituídos por pares de **nome** e **valor**:
+* O **Nome** representa a propriedade que pretendemos definir;
+* O **Valor** representa o valor que pretendemos atribuir à propriedade.
+
+Por exemplo, se pretendermos alinhar um parágrafo à direita, podemos definir essa propriedade na etiqueta \<p>, seguindo o formato ```<p align = "right"> Texto alinhado à direita</p>```
+
+Vamos testar:
+
+```
+<!DOCTYPE html> 
+<html>
+ 
+   <head> 
+      <title>Exemplo de utilização de um atributo de alinhamento</title> 
+   </head>
+	
+   <body> 
+      <p align = "left">Este texto está alinhado à esquerda</p> 
+      <p align = "center">Este texto está alinhado ao centro</p> 
+      <p align = "right">Este texto está alinhado à direita</p> 
+   </body>
+	
+</html>
+```
+
+Aqui está uma lista exaustiva de atributos para as etiquetas HTML: [https://www.w3schools.com/tags/ref_attributes.asp](https://www.w3schools.com/tags/ref_attributes.asp)
+
+## 4. Elementos de Formatação HTML
+
+Aqui estão alguns elementos de formatação HTML:
+
+* ```<b>``` - negrito
+* ```<i>``` - itálico
+* ```<u>``` - sublinhado
+* ```<sup>``` - superior à linha
+* ```<sub>``` - inferior à linha
+
+vamos testar:
+
+```
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <title>Exemplos de formatação de texto com elementos HTML</title>
+   </head>
+	
+   <body>
+      <p>A palavra seguinte está em <b>negrito</b>.</p>
+      <p>A palavra seguinte está em <i>itálico</i>.</p>
+      <p>A palavra seguinte está <u>sublinhada</u>.</p>
+      <p>A palavra seguinte está <sup>superior</sup> à linha.</p>
+      <p>A palavra seguinte está <sub>inferior</sub> à linha.</p>
+   </body>
+	
+</html>
+```
+
 ## 5. Etiquetas Meta (Meta tags) em HTML
 ## 6. Comentários em HTML
 ## 7. Imagens em HTML
