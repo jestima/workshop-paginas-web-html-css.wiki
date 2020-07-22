@@ -1,14 +1,23 @@
 # Workshop básico de construção de páginas Web com HTML e CSS @ IADE-Universidade Europeia
+## 23/07/2020
 
 ## 1. Introdução
 
-### 1.1. O que é e para que serve HTML
+* Bem-Vindos ao **Workshop básico de construção de páginas Web com HTML e CSS** do **IADE-Universidade Europeia**.
+* Este Workshop está dividido em 2 partes:
+** Uma primeira parte onde vamos falar sobre conceitos e ver alguns exemplos
+** Uma segunda parte onde vocês vão desenvolver um projeto que consiste numa página Web sobre vocês próprios.
+* Pelo meio faremos um pequeno intervalo
+
+### 1.1. O que é e para que serve HTML e CSS
 
 **HTML** significa **Hyper Text Markup Language**, que é a linguagem mais usada no desenvolvimento de páginas Web. Foi criada por Berners-Lee no final de 1991 mas apenas em 1995 é que foi considerada uma linguagem standard, através da especificação "HTML 2.0". Atualmente estamos na versão HTML5 que foi publicada em 2012.
 
 HTML é uma linguagem de marcação, que é usada para "marcar" um documento de texto com etiquetas que dizem ao navegador "browser" de que forma o conteúdo deve ser estruturado quando é mostrado.
 
 Serve para definir a estrutura de páginas Web através da utilização de etiquetas disponíveis na linguagem HTML.
+
+**CSS** significa **Cascading Style Sheets** e serve para descrever como é que os elementos HTML vão ser mostrados no ecrã quando alguém aceder à página Web.
 
 ### 1.2. Documento HTML básico (Hello World) e a sua estrutura
 
@@ -27,6 +36,7 @@ Serve para definir a estrutura de páginas Web através da utilização de etiqu
 	
 </html>
 ```
+Para conseguirmos criar uma página com este código HTML, podemos usar um editor de texto e guardar a página com a extensão **html**.
 
 ### 1.3. Etiquetas (tags) e elementos em HTML
 
@@ -436,4 +446,5 @@ Vejamos o exemplo seguinte:
 </html>
 ```
 
-
+## Referências
+[1] Este tutorial foi baseado no tutorial da W3Scools disponível [aqui](https://www.w3schools.com/html/default.asp)
