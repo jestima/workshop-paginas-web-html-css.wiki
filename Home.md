@@ -122,10 +122,51 @@ Vamos testar:
 
 ### 2.4. Etiqueta para centrar conteúdo
 
+Podemos usar a etiqueta **\<center>** para centrar o texto em relação à página ou à célula de uma tabela. Há outra formas de fazer isto, que veremos mais à frente.
 
+Vamos testar:
 
-### 2.5. Etiqueta para colocar linhas horizontais
+```
+<!DOCTYPE html>
+<html>
 
+   <head>
+      <title>Exemplo para centrar texto</title>
+   </head>
+	
+   <body>
+      <p>Este texto não está centrado</p>
+      
+      <center>
+         <p>Este texto está centrado.</p>
+      </center>
+   </body>
+	
+</html>
+```
+
+### 2.5. Etiqueta para criar linhas horizontais
+
+As linhas horizontais podem ser interessantes para separar visualmente seções de um documento. a tag **\<tr>** pode ser utilizada para esse efeito.
+
+Vamos testar:
+
+```
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <title>Exemplo de linhas horizontais</title>
+   </head>
+	
+   <body>
+      <p>Este parágrafo está acima da linha</p>
+      <hr />
+      <p>Este parágrafo está abaixo da linha horizontal</p>
+   </body>
+	
+</html>
+```
 
 ## 3. Elementos HTML
 ## 4. Atributos HTML
