@@ -1,6 +1,9 @@
-# Workshop básico de HTML e CSS @ IADE-Universidade Europeia
+# Workshop básico de construção de páginas Web com HTML e CSS @ IADE-Universidade Europeia
+
 ## 1. Introdução
+
 ### 1.1. O que é e para que serve HTML
+
 **HTML** significa **Hyper Text Markup Language**, que é a linguagem mais usada no desenvolvimento de páginas Web. Foi criada por Berners-Lee no final de 1991 mas apenas em 1995 é que foi considerada uma linguagem standard, através da especificação "HTML 2.0". Atualmente estamos na versão HTML5 que foi publicada em 2012.
 
 HTML é uma linguagem de marcação, que é usada para "marcar" um documento de texto com etiquetas que dizem ao navegador "browser" de que forma o conteúdo deve ser estruturado quando é mostrado.
@@ -203,7 +206,33 @@ Vamos testar:
 
 Aqui está uma lista exaustiva de atributos para as etiquetas HTML: [https://www.w3schools.com/tags/ref_attributes.asp](https://www.w3schools.com/tags/ref_attributes.asp)
 
-## 4. Elementos de Formatação HTML
+## 4. O atributo HTML **style**
+
+O atributo HTML ```style``` serve para adicionar estilos de formatação a elementos HTML, tais como a cor, a fonte, o tamanho, entre outros.
+O atributo ```style``` tem a seguinte sintax: ```<etiqueta style="propriedade:valor;">```. A **propriedade** é na verdade uma propriedade CSS, de que falaremos um pouco mais à frente.
+
+Vamos testar alguns exemplos:
+
+```
+<!DOCTYPE html>
+<html>
+
+   <head> 
+      <title>Exemplo de utilização da propriedade style</title> 
+   </head>
+
+   <body>
+
+      <p>Este texto é normal</p>
+      <p style="color:red;">Este texto é vermelho</p>
+      <p style="color:blue;">Este texto é azul</p>
+      <p style="font-size:60px;">Este texto é grande</p>
+
+   </body>
+</html>
+```
+
+## 5. Elementos de Formatação HTML
 
 Aqui estão alguns elementos de formatação HTML:
 
@@ -234,9 +263,52 @@ vamos testar:
 </html>
 ```
 
-## 5. Etiquetas Meta (Meta tags) em HTML
 ## 6. Comentários em HTML
+
+Muitas vezes é necessário adicionar comentários ao código HTML que não pretendemos que sejam mostrados com a página Web. Os comentários podem ser adicionados no formato ```<!-- escrever os comentários aqui dentro -->```.
+
+Vamos testar com um dos exemplos anteriores.
+
+## 8. Cores em HTML
+
+As cores em HTML podem ser especificadas de várias formas. Uma delas é através do seu nome. A linguagem HTML suporta [140 nomes de cores standard](https://www.w3schools.com/colors/colors_names.asp).
+
+Exemplos de cor de fundo (_background color_):
+
+```
+<h1 style="background-color:Tomato;">Bem-vindos</h1>
+<p style="background-color:DodgerBlue;">Este é um workshop sobre construção de páginas Web, que está a ser ministrado no IADE-Universidade Europeia. Estamos a aprender a construir páginas Web simples utilizando a linguagem HTML e um pouco de CSS.</p>
+```
+
+Exemplos de cor do texto:
+
+```
+<h1 style="color:Tomato;">Bem-vindos</h1>
+<p style="color:DodgerBlue;">Este é um workshop sobre construção de páginas Web, que está a ser ministrado no IADE-Universidade Europeia. Estamos a aprender a construir páginas Web simples utilizando a linguagem HTML e um pouco de CSS.</p>
+```
+
+Exemplos de cor dos limites (_border color_):
+
+```
+<h1 style="border:2px solid Tomato;">Bem-vindos</h1>
+<h1 style="border:4px solid Violet;">Bem-vindos</h1>
+```
+
 ## 7. Imagens em HTML
+
+As imagens usam um elemento HTML específico, designado ```<img>```, que, juntamente com determinados atributos, permite mostrar imagens numa página Web. Há dois atributos que são obrigatórios:
+* ```src``` - representa o caminho para a imagem;
+* ```alt``` - especifica o texto alternativo que é utilizado se a imagem não puder ser visualizada.
+
+Opcionalmente, é possível alterar o tamanho da imagem que vai ser mostrada na página Web. Para isso usam-se os atributos ```Width``` e ```Height```. 
+
+Vamos testar:
+```
+<img src="html5.gif" alt="HTML5 Icon" width="128" height="128">
+
+<img src="html5.gif" alt="HTML5 Icon" style="width:128px;height:128px;">
+```
+
 ## 8. Tabelas em HTML
 ## 9. Listas em HTML
 ## 10. Links em HTML
