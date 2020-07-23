@@ -5,9 +5,11 @@
 
 * Bem-Vindos ao **Workshop básico de construção de páginas Web com HTML e CSS** do **IADE-Universidade Europeia**.
 * Este Workshop está dividido em 2 partes:
-   * Uma primeira parte onde vamos falar sobre conceitos e ver alguns exemplos
+   * Uma primeira parte onde vamos falar sobre conceitos e ver alguns exemplos;
    * Uma segunda parte onde vocês vão desenvolver um projeto que consiste numa página Web sobre vocês próprios.
 * Pelo meio faremos um pequeno intervalo
+
+* vamos ver se alguém já conhece ou desenvolveu em HTML e CSS
 
 ### 1.1. O que é e para que serve HTML e CSS
 
