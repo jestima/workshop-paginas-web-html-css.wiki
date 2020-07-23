@@ -9,7 +9,7 @@
    * Uma segunda parte onde vocês vão desenvolver um projeto que consiste numa página Web sobre vocês próprios.
 * Pelo meio faremos um pequeno intervalo
 
-vamos ver se alguém já conhece ou desenvolveu em HTML e CSS
+_Vamos ver se alguém já conhece ou desenvolveu em HTML e CSS_
 
 ### 1.1. O que é e para que serve HTML e CSS
 
